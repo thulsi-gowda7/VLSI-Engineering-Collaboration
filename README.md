@@ -27,3 +27,7 @@ This repository is maintained by ECE students as part of a collaborative VLSI le
 
 Building knowledge through learning, practising, documenting and collaborating.
 
+## Advanced Git Practice
+
+Learning advanced Git commands through practical exercises.
+
