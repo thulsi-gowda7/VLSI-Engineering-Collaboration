@@ -157,3 +157,7 @@ Through this domain, students will learn:
 ## 9. Conclusion
 
 Digital Design forms the foundation of modern VLSI technology. Understanding its concepts helps students develop the knowledge required to design, simulate and verify digital integrated circuits.
+
+## Learning Progress
+
+Exploring digital logic design and combinational and sequential circuits.
