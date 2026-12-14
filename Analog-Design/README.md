@@ -120,3 +120,7 @@ Through this domain, students will learn:
 ## 8. Conclusion
 
 Analog Design is a fundamental part of VLSI technology. It enables integrated circuits to interact with real-world signals and supports applications in communication, sensing, audio and power management.
+
+## Learning Progress
+
+Exploring analog circuits, operational amplifiers, and semiconductor devices.
